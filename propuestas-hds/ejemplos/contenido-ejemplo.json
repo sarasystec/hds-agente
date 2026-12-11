@@ -1,0 +1,194 @@
+{
+  "_nota": "Ejemplo armado con los textos de la propuesta de Columbia (nov. 2026), ajustados para que quepan en la plantilla actual. Precios de la lista 2026: la sesión, por la tarifa por hora presencial con 1 consultora (políticas, sección 05); el reporte TKI, de tarifas-2026.csv; el material TKI no tiene tarifa y va por confirmar (los $45,500 y $380 del PDF original de Columbia no están respaldados por la lista). Las fuentes de las tarjetas y las rutas de imagen son de ejemplo: en un caso real la fuente es la cita de la transcripción o el campo de la ficha, y las imágenes las entrega Marketing.",
+  "archivo": "propuesta-columbia-manejo-de-conflictos",
+  "cliente": {
+    "nombre": "Columbia",
+    "buyer": "empresa"
+  },
+  "tema": "Manejo constructivo de conflictos",
+  "portada": {
+    "titular": "Un equipo más fuerte",
+    "tema": "Manejo constructivo de conflictos",
+    "descripcion": "Autoconocimiento y colaboración, una nueva etapa",
+    "mensaje_clave": "Continuidad del proceso con TKI®"
+  },
+  "fecha": {
+    "mes_anio": "NOVIEMBRE 2026",
+    "ciudad": "CIUDAD DE MÉXICO"
+  },
+  "punto_de_partida": {
+    "titular": "Una base que vale la pena capitalizar",
+    "contexto": "Columbia ya cuenta con un lenguaje común para comprender las diferencias individuales.",
+    "tarjetas": [
+      {
+        "titulo": "Team Type realizado",
+        "descripcion": "El equipo directivo vivió una experiencia de autoconocimiento y colaboración.",
+        "fuente": "EJEMPLO: ficha diagnóstica, antecedentes"
+      },
+      {
+        "titulo": "Capacidad interna",
+        "descripcion": "Una profesional de Talento se certificó en MBTI® y sigue impulsando su uso.",
+        "fuente": "EJEMPLO: ficha diagnóstica, recursos internos"
+      },
+      {
+        "titulo": "Siguiente evolución",
+        "descripcion": "Incorporar el TKI® para gestionar las diferencias cuando surgen conflictos."
+      }
+    ],
+    "idea_clave": "No partimos de cero: damos profundidad y continuidad al trabajo ya realizado."
+  },
+  "proposito": {
+    "titular": "Convertir las diferencias en conversaciones productivas",
+    "subtitulo": "Evolucionar del entendimiento personal a una gestión más efectiva de los desacuerdos.",
+    "texto": "Fortalecer la capacidad del equipo para reconocer sus estilos de manejo de conflicto, elegir respuestas más adecuadas y construir acuerdos desde la confianza y el diálogo abierto.",
+    "verbos": [
+      {
+        "verbo": "COMPRENDER",
+        "significado": "Cómo reacciona cada uno ante un conflicto difícil"
+      },
+      {
+        "verbo": "FLEXIBILIZAR",
+        "significado": "Elegir el estilo que cada caso pide"
+      },
+      {
+        "verbo": "COLABORAR",
+        "significado": "Abrir conversaciones y construir acuerdos juntos"
+      }
+    ]
+  },
+  "enfoque": {
+    "titular": "Dos perspectivas que se complementan",
+    "subtitulo": "El autoconocimiento adquiere valor cuando se refleja en nuestras conversaciones y decisiones.",
+    "productos": [
+      {
+        "nombre": "MBTI®",
+        "aporta": "Entender las diferencias",
+        "descripcion": "Preferencias naturales, perspectivas, comunicación e impacto en los demás."
+      },
+      {
+        "nombre": "TKI®",
+        "aporta": "Gestionar los desacuerdos",
+        "descripcion": "Cinco modos de abordar el conflicto y flexibilidad para elegir según la situación."
+      }
+    ],
+    "idea_clave": "De conocer cómo somos a reconocer cómo actuamos cuando no estamos de acuerdo."
+  },
+  "instrumento": {
+    "titular": "TKI®: cinco modos de abordar el conflicto",
+    "subtitulo": "Ningún estilo es “bueno” o “malo” por sí mismo: su efectividad depende del contexto.",
+    "clave": "No es utilizar siempre el mismo estilo.",
+    "explicacion": "Es reconocer el propio patrón y ampliar las opciones de respuesta."
+  },
+  "objetivos": {
+    "rotulo": "LA INTERVENCIÓN",
+    "titular": "Cinco objetivos, una nueva manera de conversar",
+    "subtitulo": "Una sesión para generar conciencia individual y mejorar las interacciones del equipo.",
+    "lista": [
+      "Entender qué es el conflicto.",
+      "Conocer los cinco estilos del TKI® para abordar el conflicto.",
+      "Reconocer el estilo propio ante el conflicto.",
+      "Aprender a escoger el estilo de conflicto adecuado dependiendo de las circunstancias.",
+      "Fortalecer la confianza y el diálogo abierto en el equipo."
+    ]
+  },
+  "proceso": {
+    "rotulo": "EXPERIENCIA",
+    "titular": "De los resultados individuales al diálogo del equipo",
+    "subtitulo": "Una intervención participativa que combina reflexión, aplicación y conversaciones facilitadas.",
+    "etapas": [
+      {
+        "nombre": "Comprender",
+        "descripcion": "Qué es el conflicto y por qué surge entre personas distintas."
+      },
+      {
+        "nombre": "Descubrir",
+        "descripcion": "Resultados personales de TKI® y reconocimiento de las tendencias propias."
+      },
+      {
+        "nombre": "Flexibilizar",
+        "descripcion": "Cuándo usar cada uno de los cinco modos del TKI® y por qué."
+      },
+      {
+        "nombre": "Conversar",
+        "descripcion": "Explorar situaciones del equipo y abrir el diálogo constructivo."
+      }
+    ],
+    "duracion": "4 horas presenciales"
+  },
+  "alianza": {
+    "rotulo": "CONTINUIDAD",
+    "titular": "Fortalecer al equipo y aprovechar la capacidad interna",
+    "subtitulo": "La intervención también puede convertirse en un espacio de observación para Talento.",
+    "rol_hds": "HDS facilita",
+    "que_hace_hds": "Conduce la intervención, acompaña la lectura de resultados del TKI® y facilita conversaciones relevantes para el equipo.",
+    "nombre_cliente": "Columbia · Talento",
+    "rol_cliente": "Talento puede integrarlo",
+    "que_hace_cliente": "La profesional certificada en MBTI® conoce el enfoque de facilitación y obtiene recursos para dar continuidad a conversaciones internas.",
+    "idea_clave": "Una oportunidad para profundizar el aprendizaje y promover su continuidad en Columbia."
+  },
+  "alcance": {
+    "titular": "Una intervención enfocada en el equipo",
+    "subtitulo": "Se aprovecha el trabajo ya realizado con MBTI® y se incorpora la aplicación de TKI®.",
+    "entregables": [
+      {
+        "cifra": "01",
+        "unidad": "SESIÓN",
+        "titulo": "Intervención HDS",
+        "descripcion": "Sesión presencial facilitada de manejo de conflictos (4 horas sugeridas)."
+      },
+      {
+        "cifra": "N",
+        "unidad": "REPORTES",
+        "titulo": "Aplicaciones TKI®",
+        "descripcion": "Una aplicación y reporte individual por cada participante."
+      },
+      {
+        "cifra": "01",
+        "unidad": "OPCIONAL",
+        "titulo": "Observadora de Talento",
+        "descripcion": "Participación de la profesional interna durante la intervención."
+      },
+      {
+        "cifra": "01",
+        "unidad": "LOGÍSTICA",
+        "titulo": "Proyectos HDS",
+        "descripcion": "Preparación logística, envío de aplicaciones y organización de la sesión."
+      }
+    ],
+    "notas": "N = número de participantes por confirmar · La observación no equivale a certificación TKI®."
+  },
+  "inversion": {
+    "moneda": "MXN",
+    "subtitulo": "Montos preliminares, sujetos a confirmación según el número de participantes.",
+    "conceptos": [
+      {
+        "concepto": "Intervención presencial de manejo de conflictos (horas)",
+        "unidades": 4,
+        "costo_unitario": 12500
+      },
+      {
+        "concepto": "Aplicación y reporte individual TKI®",
+        "por_participante": true,
+        "costo_unitario": 700
+      },
+      {
+        "concepto": "Material TKI®",
+        "por_confirmar": true
+      }
+    ],
+    "notas": "Precios sugeridos, sin IVA ni viáticos. Participantes (N) y material TKI® por confirmar."
+  },
+  "cierre": {
+    "frase": "El valor de conocernos",
+    "remate": "es crecer juntos.",
+    "mensaje": "El conflicto puede ser una oportunidad para conversar y avanzar como equipo."
+  },
+  "imagenes": {
+    "foto_portada": "imagenes/portada.png",
+    "foto_objetivos": "imagenes/objetivos.png",
+    "foto_cierre": "imagenes/cierre.png",
+    "logo_producto_1": "imagenes/logo-mbti.png",
+    "logo_producto_2": "imagenes/logo-tki.png",
+    "grafica_instrumento": "imagenes/grafica-tki.png"
+  }
+}

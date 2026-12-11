@@ -1,0 +1,115 @@
+{
+ "_nota": "Caso base de prueba: la cotización de Strong para el Tec (nov. 2026), con textos acortados para la plantilla de Word y el precio Público de la lista 2026. Las fechas las reescribe probar_paquete.py relativas a hoy.",
+ "archivo": "cotizacion-strong-tec",
+ "cliente": {
+  "buyer": "institucion",
+  "contacto": "Tec de Monterrey",
+  "empresa_o_area": "Orientación Vocacional",
+  "nombre_saludo": "equipo de Orientación"
+ },
+ "producto": {
+  "nombre_oficial": "Strong Interest Inventory®",
+  "subtitulo": "Orientación vocacional · The Myers-Briggs Company",
+  "nombre_corto": "Strong",
+  "modalidad": "Reporte individual",
+  "participantes": "350 aplicaciones",
+  "idioma_o_acceso": "Reporte en español"
+ },
+ "fechas": {
+  "emision": "2026-11-23",
+  "vigencia": "2026-12-31"
+ },
+ "titular": "Orientación vocacional con evidencia para cada estudiante.",
+ "parrafo": "El Strong compara los intereses de cada estudiante con los de personas de distintas ocupaciones.",
+ "alcance": [
+  {
+   "verbo": "Aplica",
+   "incluye": "Cuestionario en línea de unos 30 minutos."
+  },
+  {
+   "verbo": "Recibe",
+   "incluye": "350 reportes individuales en español."
+  },
+  {
+   "verbo": "Acompaña",
+   "incluye": "Usa los resultados en sesiones de orientación."
+  }
+ ],
+ "nota_operativa": "Programamos las aplicaciones contigo por grupo.",
+ "inversion": {
+  "moneda": "MXN",
+  "conceptos": [
+   {
+    "concepto": "Reporte Strong",
+    "cantidad": 350,
+    "unitario": 700
+   }
+  ],
+  "impuesto": {
+   "nombre": "IVA",
+   "porcentaje": 16
+  }
+ },
+ "asesora": {
+  "nombre": "Sonia Hernández",
+  "puesto": "Asesora Comercial"
+ },
+ "beneficios": [
+  {
+   "titulo": "Decisiones informadas",
+   "descripcion": "Cada estudiante ve qué ocupaciones se le parecen."
+  },
+  {
+   "titulo": "Una base común",
+   "descripcion": "Un mismo instrumento para todo el equipo."
+  },
+  {
+   "titulo": "Seis temas de interés",
+   "descripcion": "Organizados según el modelo RIASEC de Holland."
+  }
+ ],
+ "pregunta_clave": "¿Cómo acompañan hoy a sus estudiantes cuando eligen carrera?",
+ "resumen": [
+  {
+   "cifra": "350",
+   "que_es": "aplicaciones en línea"
+  },
+  {
+   "cifra": "6",
+   "que_es": "temas de interés (RIASEC)"
+  },
+  {
+   "cifra": "30 min",
+   "que_es": "aprox. por cuestionario"
+  },
+  {
+   "cifra": "1",
+   "que_es": "reporte por estudiante"
+  }
+ ],
+ "pasos": {
+  "pago": {
+   "titulo": "Comparte tus datos",
+   "descripcion": "Constancia fiscal de máximo 3 meses."
+  },
+  "factura": {
+   "titulo": "Paga tu factura",
+   "descripcion": "En los 5 días hábiles tras su emisión."
+  },
+  "inicio": {
+   "titulo": "Programa y aplica",
+   "descripcion": "Definimos grupos y fechas contigo."
+  }
+ },
+ "condiciones": {
+  "moneda_e_impuestos": "Precios en pesos mexicanos (MXN). El total incluye IVA del 16%.",
+  "plazo_de_pago": "La factura se cubre dentro de los 5 días hábiles siguientes a su emisión.",
+  "facturacion": "Constancia de situación fiscal con antigüedad no mayor a 3 meses.",
+  "uso_o_acceso": "El plazo para usar las aplicaciones no excede un año a partir del pago."
+ },
+ "anexo": {
+  "generales": "Antes de iniciar, confirma con tu asesora los datos del proyecto. Las solicitudes confirmadas se atienden en un plazo de 24 horas.",
+  "entrega_o_acceso": "Solo en formato electrónico, al correo que nos indiques.",
+  "metodos_de_pago": "Nacionales: transferencia electrónica o depósito en efectivo a Banorte."
+ }
+}

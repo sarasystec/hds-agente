@@ -1,0 +1,9 @@
+{
+  "_que_es": "Dónde están en el Drive de HDS las plantillas nativas y la biblioteca de imágenes. Se llena al instalar la skill en la cuenta de HDS; los valores de abajo son los de la copia de trabajo del 2026-12-03 y la prueba del 2026-12-11.",
+  "plantilla_propuesta_slides": "1awTiQ5nJrJGSOXmvot_61ZJFo8syEgZ3FaHmemvlu2E",
+  "plantilla_cotizacion_docs": "1uzJ1tM6pCCviSa4rNkHbuPiHJeZJgoXQomEADgkYFE8",
+  "carpeta_biblioteca_imagenes": "POR DEFINIR: Marketing la crea y la comparte por enlace (cualquiera con el enlace puede ver)",
+  "carpeta_clientes": "1V37puC2lJRO8d9GErEW0HEBC9JIM3BPt",
+  "_carpeta_clientes": "06 Clientes y documentos, en el Drive de HDS",
+  "_plantilla_cotizacion_docs": "Versión nativa v5 del 2026-12-11: 3 páginas aun con dos conceptos, descuento e IVA, y la fila del segundo concepto. Hoy está en el Drive de Sara; al instalar se mueve al Drive de HDS. Se rehace con execution/preparar_cotizacion_para_docs.py y execution/ajustar_plantilla_docs.py, y después se vuelve a mapear con execution/mapear_plantilla_docs.py: el generador trabaja con las posiciones de assets/mapa-cotizacion-docs.json."
+}

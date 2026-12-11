@@ -1,0 +1,254 @@
+{
+ "documento": "1uzJ1tM6pCCviSa4rNkHbuPiHJeZJgoXQomEADgkYFE8",
+ "marcadores": {
+  "[Nombre oficial del producto®]#0": 18,
+  "[Subtítulo: modalidad · proveedor]#0": 49,
+  "[Contacto o institución]#0": 104,
+  "[Empresa o área]#0": 129,
+  "[Fecha de emisión]#0": 152,
+  "[Nombre corto]#0": 188,
+  "[Qué recibe el cliente]#0": 227,
+  "[Cantidad]#0": 266,
+  "[Dato clave]#0": 294,
+  "[PARA TU ORGANIZACIÓN · PRÁCTICA · INSTITUCIÓN]#0": 312,
+  "[Titular de valor para el cliente, en máximo 3 líneas]#0": 360,
+  "[Nombre]#0": 421,
+  "[Párrafo de 2 a 3 líneas: qué es el producto, qué resuelve y cómo se adapta a su operación.]#0": 431,
+  "[Verbo 1]#0": 557,
+  "[Qué incluye, en una línea.]#0": 567,
+  "[Verbo 2]#0": 610,
+  "[Qué incluye, en una línea.]#1": 620,
+  "[Verbo 3]#0": 663,
+  "[Qué incluye, en una línea.]#2": 673,
+  "[Nota operativa: acceso, entrega o programación.]#0": 707,
+  "[$ Total]#0": 782,
+  "[Moneda]#0": 792,
+  "[IVA incluido · más impuestos]#0": 801,
+  "[cantidad]#0": 834,
+  "[$ monto]#0": 853,
+  "[%]#0": 870,
+  "[$]#0": 945,
+  "[%]#1": 997,
+  "[–$]#0": 1003,
+  "[$]#1": 1020,
+  "[Impuesto %]#0": 1026,
+  "[$]#2": 1040,
+  "[$ Total]#1": 1053,
+  "MES#0": 1072,
+  "DD#0": 1076,
+  "[fecha de vigencia]#0": 1120,
+  "[Nombre de la asesora]#0": 1185,
+  "[Puesto]#0": 1210,
+  "[PARA TU …]#0": 1265,
+  "[Beneficio 1]#0": 1311,
+  "[Descripción breve, máximo 2 líneas.]#0": 1325,
+  "[Beneficio 2]#0": 1372,
+  "[Descripción breve, máximo 2 líneas.]#1": 1386,
+  "[Beneficio 3]#0": 1433,
+  "[Descripción breve, máximo 2 líneas.]#2": 1447,
+  "[Pregunta clave que invite al cliente a observar su situación]#0": 1490,
+  "[$ Total moneda]#0": 1597,
+  "[Cifra]#0": 1617,
+  "[Cifra]#1": 1626,
+  "[Cifra]#2": 1635,
+  "[Cifra]#3": 1644,
+  "[qué es]#0": 1654,
+  "[qué es]#1": 1664,
+  "[qué es]#2": 1674,
+  "[qué es]#3": 1684,
+  "[Paso de pago]#0": 1814,
+  "[Según cliente nacional o internacional.]#0": 1829,
+  "[Paso de factura]#0": 1880,
+  "[Comprobante o datos fiscales.]#0": 1898,
+  "[Inicio]#0": 1939,
+  "[Registro, aplicación o acceso.]#0": 1948,
+  "[Nombre de la asesora]#1": 2127,
+  "[Puesto]#1": 2150,
+  "[MXN con IVA incluido, o USD más impuestos y retenciones locales.]#0": 2257,
+  "[%]#2": 2338,
+  "[motivo]#0": 2342,
+  "[fecha]#0": 2369,
+  "[Plazo y seguimiento de cobranza vigentes.]#0": 2395,
+  "[Requisitos fiscales del cliente.]#0": 2454,
+  "[Duración del acceso o plazo para usar las aplicaciones.]#0": 2505,
+  "[fecha de vigencia]#1": 2601,
+  "[Cláusulas generales del documento vigente del proveedor.]#0": 2687,
+  "[Horarios de entrega de reportes o duración del acceso a la plataforma.]#0": 2763,
+  "[Nacionales: Banorte. Internacionales: banco por confirmar o PayPal (comisión a cargo del cliente).]#0": 2855
+ },
+ "textos": {
+  "[Nombre oficial del producto®]#0": "[Nombre oficial del producto®]",
+  "[Subtítulo: modalidad · proveedor]#0": "[Subtítulo: modalidad · proveedor]",
+  "[Contacto o institución]#0": "[Contacto o institución]",
+  "[Empresa o área]#0": "[Empresa o área]",
+  "[Fecha de emisión]#0": "[Fecha de emisión]",
+  "[Nombre corto]#0": "[Nombre corto]",
+  "[Qué recibe el cliente]#0": "[Qué recibe el cliente]",
+  "[Cantidad]#0": "[Cantidad]",
+  "[Dato clave]#0": "[Dato clave]",
+  "[PARA TU ORGANIZACIÓN · PRÁCTICA · INSTITUCIÓN]#0": "[PARA TU ORGANIZACIÓN · PRÁCTICA · INSTITUCIÓN]",
+  "[Titular de valor para el cliente, en máximo 3 líneas]#0": "[Titular de valor para el cliente, en máximo 3 líneas]",
+  "[Nombre]#0": "Hola, [Nombre]. [Párrafo de 2 a 3 líneas: qué es el producto, qué resuelve y cómo se adapta a su operación.]",
+  "[Párrafo de 2 a 3 líneas: qué es el producto, qué resuelve y cómo se adapta a su operación.]#0": "Hola, [Nombre]. [Párrafo de 2 a 3 líneas: qué es el producto, qué resuelve y cómo se adapta a su operación.]",
+  "[Verbo 1]#0": "[Verbo 1]",
+  "[Qué incluye, en una línea.]#0": "[Qué incluye, en una línea.]",
+  "[Verbo 2]#0": "[Verbo 2]",
+  "[Qué incluye, en una línea.]#1": "[Qué incluye, en una línea.]",
+  "[Verbo 3]#0": "[Verbo 3]",
+  "[Qué incluye, en una línea.]#2": "[Qué incluye, en una línea.]",
+  "[Nota operativa: acceso, entrega o programación.]#0": "[Nota operativa: acceso, entrega o programación.]",
+  "[$ Total]#0": "[$ Total] [Moneda]",
+  "[Moneda]#0": "[$ Total] [Moneda]",
+  "[IVA incluido · más impuestos]#0": "[IVA incluido · más impuestos] · [cantidad]",
+  "[cantidad]#0": "[IVA incluido · más impuestos] · [cantidad]",
+  "[$ monto]#0": "Ahorras [$ monto] con el [%] de descuento*",
+  "[%]#0": "Ahorras [$ monto] con el [%] de descuento*",
+  "[$]#0": "[$]",
+  "[%]#1": "Descuento [%]*",
+  "[–$]#0": "[–$]",
+  "[$]#1": "[$]",
+  "[Impuesto %]#0": "[Impuesto %]",
+  "[$]#2": "[$]",
+  "[$ Total]#1": "[$ Total]",
+  "MES#0": "MES",
+  "DD#0": "DD",
+  "[fecha de vigencia]#0": "Esta cotización está vigente hasta el [fecha de vigencia].",
+  "[Nombre de la asesora]#0": "[Nombre de la asesora] · [Puesto]",
+  "[Puesto]#0": "[Nombre de la asesora] · [Puesto]",
+  "[PARA TU …]#0": "[PARA TU …]",
+  "[Beneficio 1]#0": "[Beneficio 1]",
+  "[Descripción breve, máximo 2 líneas.]#0": "[Descripción breve, máximo 2 líneas.]",
+  "[Beneficio 2]#0": "[Beneficio 2]",
+  "[Descripción breve, máximo 2 líneas.]#1": "[Descripción breve, máximo 2 líneas.]",
+  "[Beneficio 3]#0": "[Beneficio 3]",
+  "[Descripción breve, máximo 2 líneas.]#2": "[Descripción breve, máximo 2 líneas.]",
+  "[Pregunta clave que invite al cliente a observar su situación]#0": "[Pregunta clave que invite al cliente a observar su situación]",
+  "[$ Total moneda]#0": "Lo que incluye tu inversión de [$ Total moneda]",
+  "[Cifra]#0": "[Cifra]",
+  "[Cifra]#1": "[Cifra]",
+  "[Cifra]#2": "[Cifra]",
+  "[Cifra]#3": "[Cifra]",
+  "[qué es]#0": "[qué es]",
+  "[qué es]#1": "[qué es]",
+  "[qué es]#2": "[qué es]",
+  "[qué es]#3": "[qué es]",
+  "[Paso de pago]#0": "[Paso de pago]",
+  "[Según cliente nacional o internacional.]#0": "[Según cliente nacional o internacional.]",
+  "[Paso de factura]#0": "[Paso de factura]",
+  "[Comprobante o datos fiscales.]#0": "[Comprobante o datos fiscales.]",
+  "[Inicio]#0": "[Inicio]",
+  "[Registro, aplicación o acceso.]#0": "[Registro, aplicación o acceso.]",
+  "[Nombre de la asesora]#1": "[Nombre de la asesora]",
+  "[Puesto]#1": "[Puesto]",
+  "[MXN con IVA incluido, o USD más impuestos y retenciones locales.]#0": "[MXN con IVA incluido, o USD más impuestos y retenciones locales.]",
+  "[%]#2": "[%] [motivo], vigente hasta el [fecha].",
+  "[motivo]#0": "[%] [motivo], vigente hasta el [fecha].",
+  "[fecha]#0": "[%] [motivo], vigente hasta el [fecha].",
+  "[Plazo y seguimiento de cobranza vigentes.]#0": "[Plazo y seguimiento de cobranza vigentes.]",
+  "[Requisitos fiscales del cliente.]#0": "[Requisitos fiscales del cliente.]",
+  "[Duración del acceso o plazo para usar las aplicaciones.]#0": "[Duración del acceso o plazo para usar las aplicaciones.]",
+  "[fecha de vigencia]#1": "Hasta el [fecha de vigencia].",
+  "[Cláusulas generales del documento vigente del proveedor.]#0": "[Cláusulas generales del documento vigente del proveedor.]",
+  "[Horarios de entrega de reportes o duración del acceso a la plataforma.]#0": "[Horarios de entrega de reportes o duración del acceso a la plataforma.]",
+  "[Nacionales: Banorte. Internacionales: banco por confirmar o PayPal (comisión a cargo del cliente).]#0": "[Nacionales: Banorte. Internacionales: banco por confirmar o PayPal (comisión a cargo del cliente).]"
+ },
+ "filas": {
+  "concepto_a": {
+   "tabla": 890,
+   "fila": 1,
+   "inicio": 911,
+   "fin": 949,
+   "detalle": [
+    913,
+    "[Concepto] · [cant. × $ unit.]"
+   ],
+   "importe": [
+    945,
+    "[$]"
+   ]
+  },
+  "concepto_b": {
+   "tabla": 890,
+   "fila": 2,
+   "inicio": 949,
+   "fin": 985,
+   "detalle": [
+    951,
+    "[Concepto B] · [detalle B]"
+   ],
+   "importe": [
+    979,
+    "[$ B]"
+   ]
+  },
+  "descuento": {
+   "tabla": 890,
+   "fila": 3,
+   "inicio": 985,
+   "fin": 1008
+  },
+  "impuesto": {
+   "tabla": 890,
+   "fila": 5,
+   "inicio": 1024,
+   "fin": 1044
+  },
+  "condicion_descuento": {
+   "tabla": 2212,
+   "fila": 2,
+   "inicio": 2324,
+   "fin": 2378,
+   "cebra": [
+    {
+     "rgbColor": {
+      "red": 0.16470589,
+      "green": 0.1764706,
+      "blue": 0.5019608
+     }
+    },
+    null,
+    {
+     "rgbColor": {
+      "red": 0.9490196,
+      "green": 0.9647059,
+      "blue": 0.98039216
+     }
+    },
+    null,
+    {
+     "rgbColor": {
+      "red": 0.9490196,
+      "green": 0.9647059,
+      "blue": 0.98039216
+     }
+    },
+    null,
+    {
+     "rgbColor": {
+      "red": 0.9490196,
+      "green": 0.9647059,
+      "blue": 0.98039216
+     }
+    }
+   ],
+   "columnas": 2
+  }
+ },
+ "parrafos": {
+  "ahorro": {
+   "inicio": 845,
+   "fin": 888,
+   "borrar": [
+    844,
+    887
+   ]
+  }
+ },
+ "encabezado": [
+  {
+   "marcador": "[Producto]",
+   "inicio": 20,
+   "segmento": "kix.hf0"
+  }
+ ]
+}

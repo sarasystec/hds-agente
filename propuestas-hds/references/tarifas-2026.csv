@@ -1,0 +1,122 @@
+familia,producto,detalle,id_proveedor,publico_mxn,publico_usd,practitioner_alianza_mxn,practitioner_alianza_usd,hds_assessments_usd
+PROVEEDOR,PRODUCTO,DETALLE,ID,PESOS,USD,PESOS,USD,USD
+CERTIFICACIONES,Certificación MBTI Híbrida,,,30000,1500,,,
+CERTIFICACIONES,Certificación MBTI Online per pax / Live,"Incluye envío virtual de: Prework, credencial, diploma y acceso a material virtual",,35000,1944,,,
+CERTIFICACIONES,Certificación MBTI In-Company,Grupo mínimo recomendable 5 y máximo 8 personas,,125000,6944,,,
+CERTIFICACIONES,Material impreso Certificación MBTI,Incluye 2 booklets y carpeta. No incluye gastos de envío,,2000,111,,,
+CERTIFICACIONES,Certificación Firo-B Híbrida,,,25400,1270,,,
+CERTIFICACIONES,Certificación Firo-B Online per pax / Live,,,28050,1558,,,
+CERTIFICACIONES,Material impreso Certificación Firo-B,Incluye 1 booklet y carpeta. No incluye gastos de envío,,2000,111,,,
+CERTIFICACIONES,Certificación Personality and ability assessment (PAA) Online per pax,,,50000,2500,,,
+CERTIFICACIONES,14 días adicionales Plataforma Hybrid,,,3000,167,,,
+HDS DIAGNÓSTICOS,Reactivo 360° TEST,Cuestionario,,55,3.25,44,2.60,
+HDS DIAGNÓSTICOS,Semana de plataforma 360°,,,2750,162,,,
+HDS DIAGNÓSTICOS,Reactivo 360° Customizado,,,63,3.75,51,3,
+HDS DIAGNÓSTICOS,Reporte Integrado 360°,,,1200,70,960,56,
+HDS DIAGNÓSTICOS,Leaderailers,,,756,36,605,28,35
+HDS DIAGNÓSTICOS,Diagnóstico Pre-coaching (PCD),,,1512,72,1210,56,70
+HDS DIAGNÓSTICOS,ResilienTest,,,756,36,605,28,35
+TMBC DIAGNÓSTICOS,MBTI® Profile Report (Form M/Step I™) - Latin American Spani,MBTI Step I - Español,ES-MX-261145-1033-01,1400,56,700,28,27
+TMBC DIAGNÓSTICOS,MBTI® Profile Report (Form M/Step I™),MBTI Step I - Inglés,261145,1400,56,700,28,27
+TMBC DIAGNÓSTICOS,MBTI® Interpretive Report (Form Q/Step II™) - Latin American,MBTI Step II - Español,ES-MX-267149-1033-01,3400,136,1700,68,66
+TMBC DIAGNÓSTICOS,MBTI® Interpretive Report (Form Q/Step II™),MBTI Step II - Inglés,267149,3400,136,1700,68,66
+TMBC DIAGNÓSTICOS,MBTI® Career Report (Form M/Step I™),MBTI Career Report - Inglés,262153,1050,42,525,21,20
+TMBC DIAGNÓSTICOS,MBTI® Conflict Style Report (Form M/Step I™),MBTI Conflict Style Report - Inglés,261161,1950,78,975,39,38
+TMBC DIAGNÓSTICOS,MBTI® Team Report (Form M/Step I™),MBTI Team Report - Inglés,261248,1950,78,975,39,38
+TMBC DIAGNÓSTICOS,MBTI Team Report - Latin American Spanish,MBTI Team Report - Español,ES-MX-261248-1033-01,1950,78,975,39,38
+TMBC DIAGNÓSTICOS,MBTI® Decision-Making Style Report (Form M/Step I™),MBTI Decision-Making Style Report - Inglés,261190,1950,78,975,39,38
+TMBC DIAGNÓSTICOS,MBTI® Stress Management Report (Form M/Step I™),MBTI Stress Management Report - Inglés,261191,1950,78,975,39,38
+TMBC DIAGNÓSTICOS,MBTI® Communication Style Report (Form M/Step I™),MBTI Communication Style Report - Inglés,261189,1950,78,975,39,38
+TMBC DIAGNÓSTICOS,MBTI® Interpretive Report for Organizations (Form M/Step I™),MBTI IRO - Inglés,261146,2350,94,1175,47,46
+TMBC DIAGNÓSTICOS,MBTI® Personal Impact Report (Form M/Step I™),MBTI Personal Impact Report - Inglés,216010,4350,174,2175,87,84
+TMBC DIAGNÓSTICOS,MBTI®Complete (Global Step I™) - Latin American Spanish,MBTI Complete - Español,ES-MX-161003,1550,62,,,60
+TMBC DIAGNÓSTICOS,TKI Profile and Interpretive Report,TKI Reporte Interpretativo - Español,ES-MX-248248-1033-01,700,28,,,27
+TMBC DIAGNÓSTICOS,TKI Profile and Interpretive Report,TKI Reporte Interpretativo - Inglés,248248,700,28,,,27
+TMBC DIAGNÓSTICOS,FIRO-B® Profile Report,Firo-B profile - Inglés,220160,1400,56,700,28,27
+TMBC DIAGNÓSTICOS,FIRO-B® Interpretive Report for Organizations,Firo-B IRO - Inglés,210255,1500,60,750,30,29
+TMBC DIAGNÓSTICOS,FIRO-B® Interpretive Report for Organizations - Latin American Spanish,Firo-B IRO - Español,ES-MX-210255-1033-01,1500,60,750,30,29
+TMBC DIAGNÓSTICOS,Strong Interest Inventory® Profile Report,Strong Profile,284108,700,28,350,14,13
+TMBC DIAGNÓSTICOS,Strong Interest Inventory® Interpretive Report,Strong Interpretive,284104,1000,40,500,20,19
+TMBC DIAGNÓSTICOS,"Strong Interest Inventory® Profile Report, College Edition",Strong Profile College,284106,700,28,350,14,13
+TMBC DIAGNÓSTICOS,"Strong Interest Inventory® Profile Report, College Edition + Interpretive Report",Strong College Interpretive,284220,1000,40,500,20,19
+TMBC DIAGNÓSTICOS,"Strong Interest Inventory® Profile Report, College Edition + Strong and MBTI Career Report",Strong Profile + Strong y MBTI,289246,1150,46,575,23,22
+TMBC DIAGNÓSTICOS,"Strong Interest Inventory® Profile Report, High School Edition",Strong Profile High School,284105,650,26,325,13,12
+TMBC DIAGNÓSTICOS,"Strong Interest Inventory® Profile Report, High School Edition + Interpretive Report",Strong Interpretive High School,284210,950,38,475,19,18
+TMBC DIAGNÓSTICOS,iStartStrong™ Report,iStartStrong Report,287700,700,28,350,14,13
+SHL DIAGNÓSTICOS,Aplicación de cuestionario OPQ,,,1050,42,840,33.60,
+SHL DIAGNÓSTICOS,OPQ Reporte de Perfil,,,425,17,340,13.60,
+SHL DIAGNÓSTICOS,OPQ Reporte de Ventas y Motivacional - Español,,,2500,100,2000,80,
+SHL DIAGNÓSTICOS,OPQ Reporte de Ventas y Motivacional - Otros idiomas,,,5000,200,4000,160,
+SHL DIAGNÓSTICOS,OPQ Reporte de Competencias Universales - Español,,,1050,42,840,33.60,
+SHL DIAGNÓSTICOS,OPQ Reporte de Competencias Universales - Otros idiomas,,,2700,108,2160,86.40,
+SHL DIAGNÓSTICOS,OPQ Reporte de Agenda de Desarrollo - Español,,,1675,67,1340,53.60,
+SHL DIAGNÓSTICOS,OPQ Reporte de Agenda de Desarrollo - Otros idiomas,,,3325,133,2660,106.40,
+SHL DIAGNÓSTICOS,OPQ Reporte al Gerente,,,3325,133,2660,106.40,
+SHL DIAGNÓSTICOS,OPQ Reporte de Liderazgo,,,12500,500,10000,400,
+SHL DIAGNÓSTICOS,OPQ Reporte de Impacto en el equipo,,,1675,67,1340,53.60,
+SHL DIAGNÓSTICOS,OPQ Reporte para el candidato,,,2075,83,1660,66.40,
+SHL DIAGNÓSTICOS,OPQ Reporte de estilos de liderazgo y tipos de equipo,,,2075,83,1660,66.40,
+SHL DIAGNÓSTICOS,OPQ Presteza Digital (Digital Readiness),,,3325,133,2660,106.40,
+SHL DIAGNÓSTICOS,Reporte Motivacional MQ,Incluye la aplicación,,1250,50,1000,40,
+SHL DIAGNÓSTICOS,Verify Inductivo,,,825,33,660,26.40,
+SHL DIAGNÓSTICOS,Verify Numérico,,,825,33,660,26.40,
+SHL DIAGNÓSTICOS,Verify Verbal,,,825,33,660,26.40,
+SHL DIAGNÓSTICOS,Verify Deductivo,,,825,33,660,26.40,
+SHL DIAGNÓSTICOS,Verify GAS (Global ability screening),,,425,17,340,13.60,
+SHL DIAGNÓSTICOS,Verify Manejo de información - Verify Checking,,,825,33,660,26.40,
+SHL DIAGNÓSTICOS,Verify Seguimiento instrucciones,,,625,25,500,20,
+SHL DIAGNÓSTICOS,Verify G+,,,2925,117,2340,93.60,
+SHL DIAGNÓSTICOS,Verify Interactive Inductivo,,,925,37,740,29.60,
+SHL DIAGNÓSTICOS,Verify Interactive Numérico,,,925,37,740,29.60,
+SHL DIAGNÓSTICOS,Verify Interactive Deductivo,,,925,37,740,29.60,
+SHL DIAGNÓSTICOS,Verify Interactive G+,,,2075,83,1660,66.40,
+SHL DIAGNÓSTICOS,RemoteWorkQ,,,950,38,760,30.40,
+SHL DIAGNÓSTICOS,Integridad,,,425,17,340,13.60,
+SHL DIAGNÓSTICOS,Aplicación MQ para Altos potenciales,,,825,33,660,26.40,
+SHL DIAGNÓSTICOS,Reporte Altos Potenciales 1.0,Requiere aplicaciones de: MQ y OPQ,,11675,467,9340,373.60,
+HDS SERVICIOS,Feedback Virtual,,,4000,222,,,
+HDS SERVICIOS,Feedback Presencial,,,5000,278,,,
+HDS SERVICIOS,Feedback Grupal Virtual,1.5 hr,,15000,833,,,
+HDS SERVICIOS,Feedback Grupal Presencial,,,18750,1042,,,
+HDS SERVICIOS,Consultoría Virtual,,,5000,278,,,
+HDS SERVICIOS,Consultoría Presencial,,,6250,347,,,
+HDS SERVICIOS,Consultoría Foránea,,,8125,451,,,
+HDS SERVICIOS,Entrevista por competencias Virtual,,,4000,222,,,
+HDS SERVICIOS,Entrevista por competencias Presencial,,,5000,278,,,
+HDS SERVICIOS,Sesión de Acompañamiento Virtual,,,2000,111,,,
+HDS SERVICIOS,Sesión de Coaching Enfocado Virtual,,,4000,222,,,
+HDS SERVICIOS,Sesión de Coaching Enfocado Presencial,,,5000,278,,,
+HDS SERVICIOS,Sesión de Coaching Ejecutivo Gerencial Virtual,,,5500,306,,,
+HDS SERVICIOS,Sesión de Coaching Ejecutivo Gerencial Presencial,,,6875,382,,,
+HDS SERVICIOS,Sesión de Coaching Ejecutivo Directivo Virtual,,,7000,389,,,
+HDS SERVICIOS,Sesión de Coaching Ejecutivo Directivo Presencial,,,8750,486,,,
+HDS SERVICIOS,Proceso de Coaching de Equipos 1 consultor - Virtual,1.5 hr,,15000,833,,,
+HDS SERVICIOS,Proceso de Coaching de Equipos 2 consultores - Virtual,,,19500,1083,,,
+HDS SERVICIOS,Proceso de Coaching de Equipos 1 consultor - Presencial,,,18750,1042,,,
+HDS SERVICIOS,Proceso de Coaching de Equipos 2 consultores - Presencial,,,24375,1354,,,
+HDS SERVICIOS,Proceso de Coaching Enfocado - Virtual,3 sesiones,,12000,667,,,
+HDS SERVICIOS,Proceso de Coaching Enfocado - Presencial,3 sesiones,,15000,833,,,
+HDS SERVICIOS,Proceso de Coaching Ejecutivo Gerencial - Virtual,8 sesiones,,44000,2444,,,
+HDS SERVICIOS,Proceso de Coaching Ejecutivo Gerencial - Presencial,8 sesiones,,55000,3056,,,
+HDS SERVICIOS,Proceso de Coaching Ejecutivo Directivo - Virtual,8 sesiones,,56000,3111,,,
+HDS SERVICIOS,Proceso de Coaching Ejecutivo Directivo - Presencial,8 sesiones,,70000,3889,,,
+HDS SERVICIOS,Proceso de Coaching de Pares,"Incluye 2 MBTI Step II, 2 sesiones Feedback, 2 sesiones Coaching",,25800,1328,,,
+HDS SERVICIOS,Proceso de Coaching de Transición y reinvención profesional,6 sesiones,,33000,1833,,,
+HDS SERVICIOS,Proceso de Coaching para Líderes Mujeres,10 sesiones,,55000,3056,,,
+HDS SERVICIOS,Proceso de Coaching de Resiliencia,8 sesiones,,44000,2444,,,
+HDS SERVICIOS,Proceso de Soundboarding - Virtual,6 sesiones,,42000,2333,,,
+HDS SERVICIOS,Reforzamiento de Coaching Ejecutivo Gerencial - Virtual,3 sesiones,,16500,917,,,
+HDS SERVICIOS,Reforzamiento de Coaching Ejecutivo Gerencial - Presencial,3 sesiones,,20625,1146,,,
+HDS SERVICIOS,Reforzamiento de Coaching Ejecutivo Directivo - Virtual,3 sesiones,,21000,1167,,,
+HDS SERVICIOS,Reforzamiento de Coaching Ejecutivo Directivo - Presencial,3 sesiones,,26250,1458,,,
+HDS SERVICIOS,Sesión de sensibilización virtual,2 hrs,,25000,1389,,,
+HDS SERVICIOS,Sesión de sensibilización virtual +50 - 2 consultoras,,,30000,1750,,,
+HDS SERVICIOS,Sesión de sensibilización presencial,,,30000,1750,,,
+HDS SERVICIOS,Sesión de sensibilización presencial +50 - 2 consultoras,,,35000,1944,,,
+HDS SERVICIOS,Sesión de Asesoría especializada para Consultores Virtual,1 hr,,1750,97,,,
+HDS SERVICIOS,Ruta de Maduración,,,,4500,,,
+PRINTED MATERIALS,Booklet,,,380,21,,,
+PRINTED MATERIALS,Booklet Pack de 10,,,3500,195,,,
+PRINTED MATERIALS,Booklet importado,,,650,36,,,
+PRINTED MATERIALS,MBTI Self-Scorable Pack 10,,,6750,375,,,
+PRINTED MATERIALS,Firo-B Self-Scorable Pack de 10,,,6750,375,,,

@@ -1,0 +1,879 @@
+{
+  "_que_es": "Qué caja de la plantilla llena cada campo del contenido. d = diapositiva, id = shape_id en la plantilla. max_lineas sale de la guía por colores; el script además mide el espacio libre real y usa el menor de los dos.",
+  "pie": {
+    "marcadores": {
+      "[Cliente]": "cliente.nombre",
+      "[Tema]": "tema"
+    },
+    "objeto_google": "p14_i5"
+  },
+  "textos": [
+    {
+      "d": 1,
+      "id": 7,
+      "campos": {
+        "[CLIENTE]": "cliente.nombre_mayusculas"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 1,
+      "id": 8,
+      "campos": {
+        "[Titular de portada, máximo 3 líneas]": "portada.titular"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 1,
+      "id": 10,
+      "campos": {
+        "[Tema o producto]": "portada.tema"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 1,
+      "id": 11,
+      "campos": {
+        "[Descripción en una línea]": "portada.descripcion"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 1,
+      "id": 13,
+      "campos": {
+        "[Mensaje clave del alcance]": "portada.mensaje_clave"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 1,
+      "id": 14,
+      "campos": {
+        "[MES AÑO]": "fecha.mes_anio",
+        "[CIUDAD]": "fecha.ciudad"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 2,
+      "id": 3,
+      "campos": {
+        "[Titular: la situación del cliente]": "punto_de_partida.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 2,
+      "id": 4,
+      "campos": {
+        "[Contexto en una línea.]": "punto_de_partida.contexto"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 2,
+      "id": 10,
+      "campos": {
+        "[Antecedente 1]": "punto_de_partida.tarjetas.0.titulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 2,
+      "id": 11,
+      "campos": {
+        "[Descripción breve, máximo 3 líneas.]": "punto_de_partida.tarjetas.0.descripcion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 2,
+      "id": 17,
+      "campos": {
+        "[Antecedente 2]": "punto_de_partida.tarjetas.1.titulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 2,
+      "id": 18,
+      "campos": {
+        "[Descripción breve, máximo 3 líneas.]": "punto_de_partida.tarjetas.1.descripcion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 2,
+      "id": 24,
+      "campos": {
+        "[Siguiente paso]": "punto_de_partida.tarjetas.2.titulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 2,
+      "id": 25,
+      "campos": {
+        "[Descripción breve, máximo 3 líneas.]": "punto_de_partida.tarjetas.2.descripcion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 2,
+      "id": 28,
+      "campos": {
+        "[Idea clave en una línea]": "punto_de_partida.idea_clave"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 3,
+      "id": 3,
+      "campos": {
+        "[Titular del propósito]": "proposito.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 3,
+      "id": 4,
+      "campos": {
+        "[Subtítulo en una línea.]": "proposito.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 3,
+      "id": 6,
+      "campos": {
+        "[Propósito en 2 a 3 líneas: qué buscamos lograr con el cliente.]": "proposito.texto"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 3,
+      "id": 10,
+      "campos": {
+        "[VERBO 1]": "proposito.verbos.0.verbo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 3,
+      "id": 11,
+      "campos": {
+        "[Qué significa]": "proposito.verbos.0.significado"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 3,
+      "id": 15,
+      "campos": {
+        "[VERBO 2]": "proposito.verbos.1.verbo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 3,
+      "id": 16,
+      "campos": {
+        "[Qué significa]": "proposito.verbos.1.significado"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 3,
+      "id": 20,
+      "campos": {
+        "[VERBO 3]": "proposito.verbos.2.verbo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 3,
+      "id": 21,
+      "campos": {
+        "[Qué significa]": "proposito.verbos.2.significado"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 4,
+      "id": 3,
+      "campos": {
+        "[Titular del enfoque]": "enfoque.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 4,
+      "id": 4,
+      "campos": {
+        "[Subtítulo en una línea. De 2 a 3 instrumentos o servicios.]": "enfoque.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 4,
+      "id": 9,
+      "campos": {
+        "[Producto®]": "enfoque.productos.0.nombre"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 4,
+      "id": 10,
+      "campos": {
+        "[Qué aporta]": "enfoque.productos.0.aporta"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 4,
+      "id": 11,
+      "campos": {
+        "[Descripción del catálogo, máximo 2 líneas.]": "enfoque.productos.0.descripcion"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 4,
+      "id": 16,
+      "campos": {
+        "[Producto®]": "enfoque.productos.1.nombre"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 4,
+      "id": 17,
+      "campos": {
+        "[Qué aporta]": "enfoque.productos.1.aporta"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 4,
+      "id": 18,
+      "campos": {
+        "[Descripción del catálogo, máximo 2 líneas.]": "enfoque.productos.1.descripcion"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 4,
+      "id": 23,
+      "campos": {
+        "[Idea clave en una línea]": "enfoque.idea_clave"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 5,
+      "id": 3,
+      "campos": {
+        "[Producto®: titular del modelo]": "instrumento.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 5,
+      "id": 4,
+      "campos": {
+        "[Subtítulo en una línea.]": "instrumento.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 5,
+      "id": 10,
+      "campos": {
+        "[Idea clave del modelo]": "instrumento.clave"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 5,
+      "id": 12,
+      "campos": {
+        "[Explicación en 2 a 3 líneas.]": "instrumento.explicacion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 6,
+      "id": 2,
+      "campos": {
+        "[LA INTERVENCIÓN]": "objetivos.rotulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 6,
+      "id": 3,
+      "campos": {
+        "[Titular de los objetivos]": "objetivos.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 6,
+      "id": 4,
+      "campos": {
+        "[Subtítulo en una línea.]": "objetivos.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 6,
+      "id": 8,
+      "campos": {
+        "[Objetivo 1]": "objetivos.lista.0"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 6,
+      "id": 12,
+      "campos": {
+        "[Objetivo 2]": "objetivos.lista.1"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 6,
+      "id": 16,
+      "campos": {
+        "[Objetivo 3]": "objetivos.lista.2"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 6,
+      "id": 20,
+      "campos": {
+        "[Objetivo 4]": "objetivos.lista.3"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 6,
+      "id": 24,
+      "campos": {
+        "[Objetivo 5, el más importante]": "objetivos.lista.4"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 7,
+      "id": 2,
+      "campos": {
+        "[EXPERIENCIA]": "proceso.rotulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 7,
+      "id": 3,
+      "campos": {
+        "[Titular del proceso]": "proceso.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 7,
+      "id": 4,
+      "campos": {
+        "[Subtítulo en una línea.]": "proceso.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 7,
+      "id": 8,
+      "campos": {
+        "[Etapa 1]": "proceso.etapas.0.nombre"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 7,
+      "id": 9,
+      "campos": {
+        "[Descripción, máximo 3 líneas.]": "proceso.etapas.0.descripcion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 7,
+      "id": 12,
+      "campos": {
+        "[Etapa 2]": "proceso.etapas.1.nombre"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 7,
+      "id": 13,
+      "campos": {
+        "[Descripción, máximo 3 líneas.]": "proceso.etapas.1.descripcion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 7,
+      "id": 16,
+      "campos": {
+        "[Etapa 3]": "proceso.etapas.2.nombre"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 7,
+      "id": 17,
+      "campos": {
+        "[Descripción, máximo 3 líneas.]": "proceso.etapas.2.descripcion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 7,
+      "id": 20,
+      "campos": {
+        "[Etapa 4]": "proceso.etapas.3.nombre"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 7,
+      "id": 21,
+      "campos": {
+        "[Descripción, máximo 3 líneas.]": "proceso.etapas.3.descripcion"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 7,
+      "id": 25,
+      "campos": {
+        "[tiempo, frecuencia o modalidad]": "proceso.duracion"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 8,
+      "id": 2,
+      "campos": {
+        "[CONTINUIDAD]": "alianza.rotulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 8,
+      "id": 3,
+      "campos": {
+        "[Titular de la alianza]": "alianza.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 8,
+      "id": 4,
+      "campos": {
+        "[Subtítulo en una línea.]": "alianza.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 8,
+      "id": 7,
+      "campos": {
+        "[Rol de HDS]": "alianza.rol_hds"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 8,
+      "id": 8,
+      "campos": {
+        "[Qué hace HDS, máximo 3 líneas.]": "alianza.que_hace_hds"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 8,
+      "id": 10,
+      "campos": {
+        "[Logo del cliente · o nombre y especialidad]": "alianza.nombre_cliente"
+      },
+      "max_lineas": 1,
+      "si_hay_imagen": "logo_cliente"
+    },
+    {
+      "d": 8,
+      "id": 11,
+      "campos": {
+        "[Rol del cliente]": "alianza.rol_cliente"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 8,
+      "id": 12,
+      "campos": {
+        "[Qué hace el cliente, máximo 3 líneas.]": "alianza.que_hace_cliente"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 8,
+      "id": 15,
+      "campos": {
+        "[Idea clave en una línea]": "alianza.idea_clave"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 3,
+      "campos": {
+        "[Titular del alcance]": "alcance.titular"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 4,
+      "campos": {
+        "[Subtítulo en una línea.]": "alcance.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 7,
+      "campos": {
+        "[Cifra]": "alcance.entregables.0.cifra"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 8,
+      "campos": {
+        "[UNIDAD]": "alcance.entregables.0.unidad"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 9,
+      "campos": {
+        "[Entregable 1]": "alcance.entregables.0.titulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 10,
+      "campos": {
+        "[Descripción en 2 líneas.]": "alcance.entregables.0.descripcion"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 9,
+      "id": 13,
+      "campos": {
+        "[Cifra]": "alcance.entregables.1.cifra"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 14,
+      "campos": {
+        "[UNIDAD]": "alcance.entregables.1.unidad"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 15,
+      "campos": {
+        "[Entregable 2]": "alcance.entregables.1.titulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 16,
+      "campos": {
+        "[Descripción en 2 líneas.]": "alcance.entregables.1.descripcion"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 9,
+      "id": 19,
+      "campos": {
+        "[Cifra]": "alcance.entregables.2.cifra"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 20,
+      "campos": {
+        "[UNIDAD]": "alcance.entregables.2.unidad"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 21,
+      "campos": {
+        "[Entregable 3]": "alcance.entregables.2.titulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 22,
+      "campos": {
+        "[Descripción en 2 líneas.]": "alcance.entregables.2.descripcion"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 9,
+      "id": 25,
+      "campos": {
+        "[Cifra]": "alcance.entregables.3.cifra"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 26,
+      "campos": {
+        "[UNIDAD]": "alcance.entregables.3.unidad"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 27,
+      "campos": {
+        "[Entregable 4]": "alcance.entregables.3.titulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 9,
+      "id": 28,
+      "campos": {
+        "[Descripción en 2 líneas.]": "alcance.entregables.3.descripcion"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 9,
+      "id": 31,
+      "campos": {
+        "[Notas de alcance: participantes por confirmar, aclaraciones]": "alcance.notas"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 10,
+      "id": 4,
+      "campos": {
+        "[Subtítulo: qué cubre la inversión.]": "inversion.subtitulo"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 10,
+      "id": 8,
+      "campos": {
+        "[$ Total MXN]": "inversion.total_texto"
+      },
+      "max_lineas": 1
+    },
+    {
+      "d": 10,
+      "id": 9,
+      "campos": {
+        "[Precios sugeridos, sujetos a validación comercial; IVA, viáticos y otras condiciones.]": "inversion.notas"
+      },
+      "max_lineas": 2
+    },
+    {
+      "d": 11,
+      "id": 7,
+      "campos": {
+        "[Frase de cierre]": "cierre.frase",
+        "[remate en lima]": "cierre.remate"
+      },
+      "max_lineas": 3
+    },
+    {
+      "d": 11,
+      "id": 9,
+      "campos": {
+        "[Mensaje final en 2 a 3 líneas.]": "cierre.mensaje"
+      },
+      "max_lineas": 3
+    }
+  ],
+  "imagenes": [
+    {
+      "clave": "foto_portada",
+      "d": 1,
+      "area": 2,
+      "quitar": [
+        3,
+        4
+      ],
+      "modo": "llenar",
+      "min_ancho_px": 1400,
+      "extender_izquierda": 0.4,
+      "anclar": "derecha",
+      "_por_que": "la curva de la plantilla empieza en x=4,8 in y el área de foto en 5,0: sin esto asoma una cuña lavanda",
+      "google": {
+        "recibe": 2,
+        "borrar": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "clave": "logo_producto_1",
+      "d": 4,
+      "area": 7,
+      "quitar": [
+        8
+      ],
+      "modo": "contener",
+      "margen": 0.08,
+      "google": {
+        "recibe": 8,
+        "forma": "circulo",
+        "borrar": []
+      }
+    },
+    {
+      "clave": "logo_producto_2",
+      "d": 4,
+      "area": 14,
+      "quitar": [
+        15
+      ],
+      "modo": "contener",
+      "margen": 0.08,
+      "google": {
+        "recibe": 15,
+        "forma": "circulo",
+        "borrar": []
+      }
+    },
+    {
+      "clave": "grafica_instrumento",
+      "d": 5,
+      "area": 5,
+      "quitar": [
+        6,
+        7
+      ],
+      "modo": "contener",
+      "margen": 0.12,
+      "google": {
+        "recibe": 5,
+        "borrar": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "clave": "foto_objetivos",
+      "d": 6,
+      "area": 25,
+      "quitar": [
+        26,
+        27
+      ],
+      "modo": "llenar",
+      "min_ancho_px": 900,
+      "google": {
+        "recibe": 25,
+        "borrar": [
+          26,
+          27
+        ]
+      }
+    },
+    {
+      "clave": "logo_cliente",
+      "d": 8,
+      "caja": 10,
+      "quitar": [
+        10
+      ],
+      "modo": "contener",
+      "opcional": true,
+      "alto": 0.45,
+      "google": {
+        "recibe": 10,
+        "borrar": []
+      }
+    },
+    {
+      "clave": "foto_cierre",
+      "d": 11,
+      "area": 2,
+      "quitar": [
+        3,
+        4
+      ],
+      "modo": "llenar",
+      "min_ancho_px": 1400,
+      "anclar": "izquierda",
+      "_por_que": "guía por colores: en el cierre lo importante va del centro a la izquierda",
+      "google": {
+        "recibe": 2,
+        "borrar": [
+          3,
+          4
+        ]
+      }
+    }
+  ],
+  "tabla_inversion": {
+    "d": 10,
+    "filas_max": 3
+  },
+  "_google": "Para Google Slides: el objeto de cada pieza es p{diapositiva}_i{id} (así lo nombra la conversión de PowerPoint a Slides). 'recibe' es la pieza donde se pone la marca y que la imagen reemplaza; 'borrar', las etiquetas que sobran.",
+  "correcciones_google": [
+    {
+      "objeto": "p11_i11",
+      "estilo": {
+        "foregroundColor": {
+          "opaqueColor": {
+            "themeColor": "LIGHT1"
+          }
+        },
+        "underline": true
+      },
+      "campos": "foregroundColor,underline",
+      "_por_que": "en Slides el enlace del sitio tomó el azul de hipervínculo; en la plantilla es blanco subrayado"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "_nota": "PRUEBA 2026-12-10. Transcripción real de Unilever CARICAM; respuestas a faltantes y calibración simuladas. Imágenes tomadas de propuestas de ejemplo de HDS; logo de FIRO-B provisional.",
+  "archivo": "propuesta-unilever-caricam-board-fase-1",
+  "cliente": {
+    "nombre": "Unilever CARICAM",
+    "buyer": "empresa"
+  },
+  "tema": "Efectividad del board regional",
+  "portada": {
+    "titular": "Un board con un rumbo común",
+    "tema": "Efectividad de equipos",
+    "descripcion": "Fase 1 con el board de CARICAM",
+    "mensaje_clave": "MBTI® y FIRO-B® para 10 líderes"
+  },
+  "fecha": {
+    "mes_anio": "DICIEMBRE 2026",
+    "ciudad": "CIUDAD DE MÉXICO"
+  },
+  "punto_de_partida": {
+    "titular": "Un board nuevo con una cabeza nueva",
+    "contexto": "CARICAM opera en 10 países y su board se renovó casi por completo.",
+    "tarjetas": [
+      {
+        "titulo": "Board renovado",
+        "descripcion": "De 10 integrantes, solo dos o tres siguen en su rol, y llegó una cabeza nueva.",
+        "fuente": "Transcripción: «han quedado aproximadamente quizás unas dos o tres personas que continúan en su rol del board»; «venimos con un cambio de la cabeza como tal»"
+      },
+      {
+        "titulo": "Decisiones que suben",
+        "descripcion": "Lo que podrían decidir los gerentes sube al board y tarda semanas.",
+        "fuente": "Transcripción: «procesos que de repente se tienen que subir cuando no necesariamente tendrían que subir tan arriba». Las semanas de demora: respuesta 6 [SIM]"
+      },
+      {
+        "titulo": "Primero el board",
+        "descripcion": "Que el board viva el proceso y decida cómo llevarlo a sus gerentes."
+      }
+    ],
+    "idea_clave": "Un equipo nuevo no se integra solo: se construye conversando."
+  },
+  "proposito": {
+    "titular": "Del grupo de líderes al equipo del board",
+    "subtitulo": "Conocerse, confiar y acordar cómo deciden, antes de llegar a los gerentes.",
+    "texto": "Que el board entienda el estilo de cada integrante, construya confianza y acuerde qué decide cada nivel de la organización.",
+    "verbos": [
+      {
+        "verbo": "CONOCERSE",
+        "significado": "El estilo de cada líder y su impacto"
+      },
+      {
+        "verbo": "CONFIAR",
+        "significado": "Inclusión, control y afecto en el día a día"
+      },
+      {
+        "verbo": "ACORDAR",
+        "significado": "Qué decide el board y qué decide cada gerente"
+      }
+    ]
+  },
+  "enfoque": {
+    "titular": "Dos instrumentos, una conversación",
+    "subtitulo": "Primero cómo es cada uno; después, cómo se relacionan entre sí.",
+    "productos": [
+      {
+        "nombre": "MBTI®",
+        "aporta": "Entender las diferencias",
+        "descripcion": "Preferencias naturales, perspectivas, comunicación e impacto en los demás."
+      },
+      {
+        "nombre": "FIRO-B®",
+        "aporta": "Entender las relaciones",
+        "descripcion": "Necesidades interpersonales de inclusión, control y afecto en el equipo."
+      }
+    ],
+    "idea_clave": "De conocer cómo somos a acordar cómo trabajamos juntos."
+  },
+  "instrumento": {
+    "titular": "MBTI®: cuatro dimensiones de la persona",
+    "subtitulo": "No hay tipos mejores o peores: cada preferencia aporta fortalezas distintas.",
+    "clave": "Las diferencias no frenan al equipo.",
+    "explicacion": "El problema es no verlas. Nombrarlas abre la conversación."
+  },
+  "objetivos": {
+    "rotulo": "LA INTERVENCIÓN",
+    "titular": "Cinco objetivos para el board",
+    "subtitulo": "Dos sesiones virtuales para pasar de un grupo de líderes a un equipo.",
+    "lista": [
+      "Conocer el estilo de cada integrante y cómo influye en el board.",
+      "Entender qué necesita cada uno en inclusión, control y afecto.",
+      "Reconocer qué genera confianza entre ellos y qué la erosiona.",
+      "Acordar qué decisiones toma el board y cuáles quedan en manos de los gerentes.",
+      "Definir con el board si conviene llevar el proceso a sus 50 gerentes, y cómo."
+    ]
+  },
+  "proceso": {
+    "rotulo": "EXPERIENCIA",
+    "titular": "Del autoconocimiento al acuerdo",
+    "subtitulo": "Feedback individual antes de cada sesión, para llegar con reflexiones propias.",
+    "etapas": [
+      {
+        "nombre": "Aplicar",
+        "descripcion": "Cuestionarios MBTI® y FIRO-B® en línea para cada líder."
+      },
+      {
+        "nombre": "Conversar",
+        "descripcion": "Feedback individual de cada reporte, antes de la sesión."
+      },
+      {
+        "nombre": "Integrar",
+        "descripcion": "Dos sesiones virtuales de equipo, de 4 horas cada una."
+      },
+      {
+        "nombre": "Acordar",
+        "descripcion": "Acuerdos del board y lectura para decidir la Fase 2."
+      }
+    ],
+    "duracion": "virtual · 2 sesiones de 4 horas, enero y febrero de 2027"
+  },
+  "alianza": {
+    "rotulo": "CONTINUIDAD",
+    "titular": "El board primero, los gerentes después",
+    "subtitulo": "Lo que el board viva define si y cómo se trabaja con los 50 gerentes.",
+    "rol_hds": "HDS facilita",
+    "que_hace_hds": "Aplica los instrumentos, da el feedback individual y conduce las sesiones del board.",
+    "nombre_cliente": "Unilever CARICAM",
+    "rol_cliente": "El board decide",
+    "que_hace_cliente": "Participa completo, acuerda sus reglas de decisión y define con HDS la Fase 2.",
+    "idea_clave": "Un board alineado es la mejor palanca para empoderar a sus gerentes."
+  },
+  "alcance": {
+    "titular": "Fase 1: el board regional",
+    "subtitulo": "Diez líderes, dos instrumentos y dos sesiones de equipo, en modalidad virtual.",
+    "entregables": [
+      {
+        "cifra": "10",
+        "unidad": "LÍDERES",
+        "titulo": "Reportes individuales",
+        "descripcion": "Un reporte MBTI® y uno FIRO-B® para cada integrante del board.",
+        "concepto": "Reportes MBTI® y FIRO-B® por líder"
+      },
+      {
+        "cifra": "20",
+        "unidad": "SESIONES",
+        "titulo": "Feedback individual",
+        "descripcion": "Una sesión virtual por cada reporte, con cada uno de los líderes.",
+        "concepto": "Feedback individual virtual"
+      },
+      {
+        "cifra": "08",
+        "unidad": "HORAS",
+        "titulo": "Sesiones de equipo",
+        "descripcion": "Dos sesiones virtuales de 4 horas con todo el board reunido.",
+        "concepto": "Sesiones de equipo virtuales (horas)"
+      },
+      {
+        "cifra": "01",
+        "unidad": "LECTURA",
+        "titulo": "Cierre de la Fase 1",
+        "descripcion": "Recomendación sobre si y cómo seguir con los gerentes."
+      }
+    ],
+    "notas": "La Fase 2 (50 gerentes) y el acompañamiento de transición se cotizan por separado."
+  },
+  "inversion": {
+    "moneda": "USD",
+    "subtitulo": "Fase 1 con el board regional de 10 líderes, en modalidad virtual.",
+    "conceptos": [
+      {
+        "concepto": "Reportes MBTI® y FIRO-B® por líder",
+        "unidades": 10,
+        "costo_unitario": 116
+      },
+      {
+        "concepto": "Feedback individual virtual",
+        "unidades": 20,
+        "costo_unitario": 222
+      },
+      {
+        "concepto": "Sesiones de equipo virtuales (horas)",
+        "unidades": 8,
+        "costo_unitario": 588.24
+      }
+    ],
+    "notas": "Precios sugeridos, sujetos a validación comercial. En USD, sin IVA por ser exportación de servicios; no hay viáticos."
+  },
+  "cierre": {
+    "frase": "Un board unido",
+    "remate": "decide mejor.",
+    "mensaje": "Un board que se entiende decide mejor y delega con confianza."
+  },
+  "imagenes": {
+    "foto_portada": "imagenes/portada.png",
+    "foto_objetivos": "imagenes/objetivos.png",
+    "foto_cierre": "imagenes/cierre.png",
+    "logo_producto_1": "imagenes/logo-mbti.png",
+    "logo_producto_2": "imagenes/logo-firob-provisional.png",
+    "grafica_instrumento": "imagenes/grafica-mbti.png"
+  },
+  "encuadres": {
+    "foto_cierre": 0.87
+  }
+}
