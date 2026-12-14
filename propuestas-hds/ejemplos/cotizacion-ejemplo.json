@@ -1,5 +1,5 @@
 {
- "_nota": "Ejemplo armado con los textos de la cotización de Strong para el Tec de Monterrey (nov. 2026), con el precio Público de la lista 2026 y sin descuento (la política no da descuento por volumen en TMBC). Probado en Google Docs el 2026-12-11: 3 páginas y ninguna palabra sola.",
+ "_nota": "Ejemplo armado con los textos de la cotización de Strong para el Tec de Monterrey (nov. 2026), con el precio Público de la lista 2026 y sin descuento (la política no da descuento por volumen en TMBC). Probado en Google Docs el 2026-12-11: 3 páginas y ninguna palabra sola. Las fechas son de ejemplo y caducan: en un caso real pon la fecha de emisión de hoy y una vigencia posterior; el script se detiene si la emisión está a más de 30 días de hoy o si la vigencia ya pasó.",
  "archivo": "cotizacion-strong-tec",
  "cliente": {
   "buyer": "institucion",
@@ -16,8 +16,8 @@
   "idioma_o_acceso": "Reporte en español"
  },
  "fechas": {
-  "emision": "2026-11-23",
-  "vigencia": "2026-12-31"
+  "emision": "2026-12-14",
+  "vigencia": "2027-01-13"
  },
  "titular": "Orientación vocacional con evidencia para cada estudiante.",
  "parrafo": "El Strong compara los intereses de cada estudiante con los de personas de distintas ocupaciones.",
